@@ -1,3 +1,13 @@
+> [!IMPORTANT]
+> **Kamaji has moved to [`Kamaji.jl` (`v1.0.0+`)](https://github.com/JCorbin406/Kamaji.jl)!**
+>
+> This repository preserves the archived **`v0.x` Python prototype** of Kamaji for historical reference. Active development has moved to **[JCorbin406/Kamaji.jl](https://github.com/JCorbin406/Kamaji.jl)**—a complete redesign featuring a high-performance multi-threaded **Julia simulation core** (automatic High-Order Control Barrier Functions, polytope admissible sets, declarative YAML parameter sweeps, single-file HDF5 provenance) paired with a **Python visualization toolkit (`simviz`)** using Rerun, PyVista, and Matplotlib.
+>
+> - **New Repository:** https://github.com/JCorbin406/Kamaji.jl
+> - **New Documentation & Tutorials:** https://jcorbin406.github.io/Kamaji.jl/
+
+---
+
 # Kamaji
 
 ![Python 3.11+](https://img.shields.io/badge/python-3.11%2B-blue)
